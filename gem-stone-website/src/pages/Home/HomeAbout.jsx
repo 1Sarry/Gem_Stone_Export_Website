@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { ArrowRight, Compass } from "lucide-react";
-
+import saphireImg from '../../assets/images/SapphireAbt.jpg';
+import opalImg from "../../assets/images/Black_Opal_Rough_Gemstone.jpg";
 const HomeAbout = () => {
   return (
     <section className="py-20 bg-[#0a0f1d] relative">
@@ -40,7 +41,7 @@ const HomeAbout = () => {
           </div>
           <div className="grid grid-cols-2 gap-4">
             <img
-              src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=800&q=80"
+              src={saphireImg}
               alt="Raw gemstones sorting"
               className="rounded-2xl shadow-2xl border border-[#1c2a47] w-full h-64 object-cover"
               onError={(e) => {
@@ -49,7 +50,7 @@ const HomeAbout = () => {
               }}
             />
             <img
-              src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80"
+              src={opalImg}
               alt="Gemstone closeup"
               className="rounded-2xl shadow-2xl border border-[#1c2a47] w-full h-64 object-cover mt-8"
               onError={(e) => {

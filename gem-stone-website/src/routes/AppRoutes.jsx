@@ -1,7 +1,7 @@
 
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import MainLayout from '../components/layout/MainLayout.jsx'
-
+import { useNavigate } from 'react-router-dom'
 import Home from '../pages/Home/Home.jsx'
 import Gemstones from '../pages/Gemstones/Gemstones.jsx'
 import CategoryDetails from '../pages/CategoryDetails/CategoryDetails.jsx'
@@ -28,6 +28,7 @@ function AppRoutes() {
             element={<ProductDetails />}
           />
           <Route path="/about" element={<About />} />
+ {/*  Service Page */}
           <Route path="/export-process" element={<ExportProcess />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />

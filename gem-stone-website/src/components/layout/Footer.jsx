@@ -122,10 +122,10 @@ const Footer = () => {
                 <Phone className="h-5 w-5 shrink-0 text-[#E0A96D]" />
                 <div className="flex flex-col gap-2">
                   <a href="tel:+251116678901" className="transition-colors hover:text-[#E0A96D]">
-                    +251 116 678 901
+                    +251 912 342 816
                   </a>
                   <a href="tel:+251911234567" className="transition-colors hover:text-[#E0A96D]">
-                    +251 911 234 567
+                    +251 995 160 217
                   </a>
                 </div>
               </div>
@@ -133,10 +133,10 @@ const Footer = () => {
               <div className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#E0A96D]" />
                 <a
-                  href="mailto:exports@abyssiniagems.com"
+                  href="ethioopaltradingplc@gmail.com"
                   className="break-all transition-colors hover:text-[#E0A96D]"
                 >
-                  exports@abyssiniagems.com
+                  ethioopaltradingplc@gmail.com
                 </a>
               </div>
             </div>
