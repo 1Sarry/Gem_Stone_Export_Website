@@ -4,13 +4,15 @@ import { useNavigate } from "react-router-dom";
 import opals from "../../assets/images/OpalAbtCard.jpeg";
 import emerald from "../../assets/images/EmeraldAbtCard.jpg";
 import unImg from "../../assets/images/UnkImgCard.jpg";
+import PageBanner from "../../components/layout/PageBanner";
+import AbtBannerImg from "../../assets/images/AbtBannerImg.png";
 const About = () => {
   const navigate = useNavigate();
   return (
-    <div className="py-16 bg-[#0a0f1d]">
+    <div className="py-2 bg-[#0a0f1d]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        {/* <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <span className="text-[#E0A96D] text-xs uppercase tracking-widest font-semibold bg-[#141e33] px-3 py-1 rounded-md border border-[#E0A96D]/30">
             About Ethio Opal
           </span>
@@ -22,8 +24,15 @@ const About = () => {
             through experienced sourcing, responsible trade, and a commitment to
             quality and transparency.
           </p>
-        </div>
-
+        </div> */}
+        <PageBanner
+          eyebrow="About Ethio Opal"
+          title="From Ethiopian Origins to Global Markets"
+          description="Connecting Ethiopia’s gemstone origins with the global market
+            through experienced sourcing, responsible trade, and a commitment to
+            quality and transparency."
+          imageUrl={AbtBannerImg}
+        />
         {/* Story Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
           <div className="space-y-6">

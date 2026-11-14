@@ -2,6 +2,12 @@
 import { useState } from 'react'
 import { Mail, X } from 'lucide-react'
 import roughOpal from "../../assets/images/roughOpal.jpg";
+import crystalOpal from "../../assets/images/crystalOpal.jpg";
+import blackOpal from "../../assets/images/BlackOpal.jpeg";
+import PageBanner from '../../components/layout/PageBanner';
+import  gemstoneBannerImg from "../../assets/images/GemstonePageBanner.png";
+import emeraldCard from "../../assets/images/EmeraldGemCard.jpg";
+import  sappireCard from "../../assets/images/SappireGemCard.jpg";
 const products = [
   {
     id: 1,
@@ -14,6 +20,27 @@ const products = [
       roughOpal,
   },
   {
+    id: 3,
+    name: 'Dark Body & Vivid Color Display',
+    category: 'Opals',
+    origin: 'Black Opal',
+    description:
+      'Black opal is distinguished by its dark gray to black body tone. Its play-of-color can stand out strongly against the darker background, creating a striking contrast of spectral colors.',
+    image:
+      blackOpal,
+  },
+  
+{
+    id: 5,
+    name: 'Natural Emerald',
+    category: 'Sapphires',
+    origin: 'Sapphire',
+    description:
+      'Sapphire is a durable variety of corundum, best known for its rich blue color but also found in other shades. Its brilliance and exceptional hardness make it highly valued in fine jewelry.',
+    image:
+      sappireCard,
+  },
+  {
     id: 2,
     name: 'Transparency & Play-of-Color',
     category: 'Opals',
@@ -21,38 +48,19 @@ const products = [
     description:
       'Crystal opal is transparent to semi-transparent, allowing light to pass through its body. When precious, it displays flashes of spectral color as light interacts with its internal silica structure.',
     image:
-      'https://images.unsplash.com/photo-1615529162924-f8605388461d?auto=format&fit=crop&w=800&q=80',
-  },
-  {
-    id: 3,
-    name: 'Ethiopian Natural Opal',
-    category: 'Opals',
-    origin: 'Welo, Ethiopia',
-    description:
-      'Natural Ethiopian opals selected for their distinctive colors and play-of-color. Available for individual-stone and parcel inquiries.',
-    image:
-      'https://images.unsplash.com/photo-1615529162924-f8605388461d?auto=format&fit=crop&w=800&q=80',
+      crystalOpal,
   },
   {
     id: 4,
-    name: 'Ethiopian Natural Opal',
-    category: 'Opals',
-    origin: 'Welo, Ethiopia',
+    name: 'Rich Green Color & Natural Clarity',
+    category: 'Emeralds',
+    origin: 'Emerald',
     description:
-      'Natural Ethiopian opals selected for their distinctive colors and play-of-color. Available for individual-stone and parcel inquiries.',
+      'Emerald is a green variety of beryl, colored by trace amounts of chromium and sometimes vanadium. Its natural inclusions and rich green shades give each stone a distinctive character.',
     image:
-      'https://images.unsplash.com/photo-1615529162924-f8605388461d?auto=format&fit=crop&w=800&q=80',
+      emeraldCard,
   },
-  // {
-  //   id: 2,
-  //   name: 'Natural Emerald',
-  //   category: 'Emeralds',
-  //   origin: 'Ethiopia',
-  //   description:
-  //     'Natural emeralds offered for buyers interested in individual stones and gemstone parcels. Contact us for available specifications.',
-  //   image:
-  //     'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=80',
-  // },
+  
   // {
   //   id: 3,
   //   name: 'Natural Sapphire',
@@ -107,7 +115,7 @@ function Gemstones() {
   }
 
   return (
-    <section className="min-h-screen bg-[#0a0f1d] py-16">
+    <section className="min-h-screen bg-[#0a0f1d] py-2">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         {/* Success Message */}
@@ -127,7 +135,7 @@ function Gemstones() {
         )}
 
         {/* Page Heading */}
-        <div className="mx-auto mb-12 max-w-3xl space-y-4 text-center">
+        {/* <div className="mx-auto mb-12 max-w-3xl space-y-4 text-center">
           <span className="rounded-md border border-[#E0A96D]/30 bg-[#141e33] px-3 py-1 text-xs font-semibold uppercase tracking-widest text-[#E0A96D]">
             Gemstone Collection
           </span>
@@ -141,10 +149,15 @@ function Gemstones() {
             Contact us for individual stones, graded parcels,
             and sourcing options tailored to your requirements.
           </p>
-        </div>
-
+        </div> */}
+<PageBanner
+  eyebrow="Our Gemstone Collection"
+  title="Explore Our Ethiopian Gemstones"
+  description="Discover natural opals, emeralds, and sapphires in rough and cut forms. Explore our collections and inquire about individual stones, graded parcels, and custom sourcing."
+  imageUrl={gemstoneBannerImg}
+/>
         {/* Category Filters */}
-        <div className="mb-12 flex flex-wrap justify-center gap-3">
+        <div className="mb-12 flex flex-wrap justify-center gap-3 mt-6 ">
           {categories.map((category) => (
             <button
               key={category}
