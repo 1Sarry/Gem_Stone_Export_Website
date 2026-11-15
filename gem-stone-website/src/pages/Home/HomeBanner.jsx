@@ -6,6 +6,7 @@ import bannerImg1 from '../../assets/images/bannerimg1.jpg';;
 import bannerImg2 from '../../assets/images/bannerimg2.jpg';
 import bannerImg3 from '../../assets/images/bannerimg3.jpg';
 import gemBanner from "../../assets/images/GemsColBanner2.jpeg"
+import bannerImg4 from "../../assets/images/HomeBannerImg5.jpeg"
 const HomeBanner = ({ setCurrentPage, showToast }) => {
     const [currentSlide, setCurrentSlide] = useState(0);
 
@@ -28,7 +29,7 @@ const HomeBanner = ({ setCurrentPage, showToast }) => {
       title: "Rare Sapphires & Tourmalines",
       subtitle: "Raw Geological Wonders of East Africa",
       desc: "From the pegmatite deposits of Kenticha to Southern rift valleys, we supply high-carat uncut sapphire crystals and multi-color tourmaline parcels directly to global wholesalers.",
-      image:bannerImg3,
+      image:bannerImg4,
       badge: "Certified Parcels"
     }
   ];
