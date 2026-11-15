@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { ArrowRight, Compass } from "lucide-react";
-import saphireImg from '../../assets/images/SapphireAbt.jpg';
-import opalImg from "../../assets/images/Black_Opal_Rough_Gemstone.jpg";
+import saphireImg from "../../assets/images/SapphireAbt.jpg";
+import opalImg from "../../assets/images/Black_Opal_Rough_Gemstone.JPG";
 const HomeAbout = () => {
   return (
     <section className="py-20 bg-[#0a0f1d] relative">
@@ -16,18 +16,18 @@ const HomeAbout = () => {
               Connecting Ethiopia’s Gemstone Heritage with Global Markets
             </h2>
             <p className="text-gray-300 leading-relaxed">
-              Established in 2025, Ethio Opal Trading PLC is an export-ready gemstone 
-              trading enterprise based in Ethiopia, operating close to the source. 
-              While the company’s corporate framework was formalized in 2025, its specialists 
-              bring <strong>years of hands-on experience</strong> in gemstone sourcing, rough valuation, 
-              and gemological inspection.
-
-
+              Established in 2025, Ethio Opal Trading PLC is an export-ready
+              gemstone trading enterprise based in Ethiopia, operating close to
+              the source. While the company’s corporate framework was formalized
+              in 2025, its specialists bring{" "}
+              <strong>years of hands-on experience</strong> in gemstone
+              sourcing, rough valuation, and gemological inspection.
             </p>
             <p className="text-gray-400 leading-relaxed text-sm">
-              We connect regional artisanal sources with international jewelers, lapidaries, and 
-              wholesale buyers through a commitment to transparent sourcing, 
-              responsible business practices, and compliant export processes.
+              We connect regional artisanal sources with international jewelers,
+              lapidaries, and wholesale buyers through a commitment to
+              transparent sourcing, responsible business practices, and
+              compliant export processes.
             </p>
             <div className="pt-4">
               <button
