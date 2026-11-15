@@ -281,10 +281,10 @@ useEffect(() => {
               <button
                 type="submit"
                 disabled={isSending}
-                className="w-full bg-gradient-to-r from-[#E0A96D] to-[#c78b4e] text-black font-semibold py-4 rounded-xl text-sm shadow-xl hover:scale-[1.02] transition-transform flex items-center justify-center space-x-2 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
+                className="w-full bg-gradient-to-r from-[#E0A96D] to-[#c78b4e] text-black font-semibold py-4 rounded-xl text-sm shadow-xl hover:scale-[1.02] transition-transform flex items-center justify-center space-x-2 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100 cursor-pointer"
               >
                 <Send className="w-5 h-5" />
-                <span>
+                <span className="">
                   {isSending
                     ? "Sending Inquiry..."
                     : "Send Message to Export Desk"}

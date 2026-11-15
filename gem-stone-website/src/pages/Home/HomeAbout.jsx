@@ -2,7 +2,9 @@ import React, { useState, useEffect, useRef } from "react";
 import { ArrowRight, Compass } from "lucide-react";
 import saphireImg from "../../assets/images/SapphireAbt.jpg";
 import opalImg from "../../assets/images/Black_Opal_Rough_Gemstone.JPG";
+import { useNavigate } from "react-router-dom";
 const HomeAbout = () => {
+  const navigate = useNavigate();
   return (
     <section className="py-20 bg-[#0a0f1d] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -31,8 +33,8 @@ const HomeAbout = () => {
             </p>
             <div className="pt-4">
               <button
-                onClick={() => setCurrentPage("about")}
-                className="inline-flex items-center space-x-2 text-[#E0A96D] font-semibold hover:text-white transition-colors group"
+                onClick={() => navigate("/about")}
+                className="cursor-pointer inline-flex items-center space-x-2 text-[#E0A96D] font-semibold hover:text-white transition-colors group"
               >
                 <span>Discover Our Story</span>
                 <ArrowRight className="w-5 h-5 transform group-hover:translate-x-1 transition-transform" />

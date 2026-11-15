@@ -11,7 +11,7 @@ const HomeService = () => {
           <span className="text-[#E0A96D] text-xs uppercase tracking-widest font-semibold bg-[#141e33] px-3 py-1 rounded-md border border-[#E0A96D]/30">
             Flexible Supply Solutions
           </span>
-          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white py-2">
+          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white py-2 mt-4">
             Gemstone Supply Tailored to Your Needs
           </h2>
           <p className="text-gray-400 text-sm sm:text-base">

@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Gem, Menu, X } from 'lucide-react'
 
+// import logo from "favicon.ico"
 const navigation = [
   { to: '/', label: 'Home', end: true },
   { to: '/about', label: 'About Us' },
@@ -28,11 +29,13 @@ const Header = () => {
           <Link
             to="/"
             onClick={closeMobileMenu}
-            aria-label="Abyssinia Gems and Minerals Export home"
+            aria-label="Ethio Opal Gems and Minerals Export home"
             className="group flex shrink-0 items-center space-x-3"
           >
             <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#E0A96D]/50 bg-gradient-to-br from-[#E0A96D] to-[#141e33] shadow-lg transition-transform group-hover:scale-105">
               <Gem className="h-6 w-6 text-[#E0A96D]" />
+              
+              {/* <img src={logo} alt="Ethio Opal Logo" /> */}
             </div>
 
             <div>

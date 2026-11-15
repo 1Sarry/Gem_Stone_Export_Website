@@ -1,7 +1,7 @@
 
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import MainLayout from '../components/layout/MainLayout.jsx'
-import { useNavigate } from 'react-router-dom'
+import ScrollToTop from '../components/ScrollToTop.jsx'
 import Home from '../pages/Home/Home.jsx'
 import Gemstones from '../pages/Gemstones/Gemstones.jsx'
 import CategoryDetails from '../pages/CategoryDetails/CategoryDetails.jsx'
@@ -15,22 +15,29 @@ import NotFound from '../pages/NotFound/NotFound.jsx'
 function AppRoutes() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
+
       <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={<Home />} />
           <Route path="/gemstones" element={<Gemstones />} />
+
           <Route
             path="/gemstones/category/:slug"
             element={<CategoryDetails />}
           />
+
           <Route
             path="/gemstones/product/:slug"
             element={<ProductDetails />}
           />
+
           <Route path="/about" element={<About />} />
- {/*  Service Page */}
+
           <Route path="/export-process" element={<ExportProcess />} />
+
           <Route path="/contact" element={<Contact />} />
+
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         </Route>
 
