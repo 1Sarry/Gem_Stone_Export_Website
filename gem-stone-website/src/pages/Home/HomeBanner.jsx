@@ -5,7 +5,7 @@ import {
 import bannerImg1 from '../../assets/images/bannerimg1.jpg';; 
 import bannerImg2 from '../../assets/images/bannerimg2.jpg';
 import bannerImg3 from '../../assets/images/bannerimg3.jpg';
-
+import gemBanner from "../../assets/images/GemsColBanner2.jpeg"
 const HomeBanner = ({ setCurrentPage, showToast }) => {
     const [currentSlide, setCurrentSlide] = useState(0);
 
@@ -14,7 +14,7 @@ const HomeBanner = ({ setCurrentPage, showToast }) => {
       title: "Majestic Ethiopian Welo Opals",
       subtitle: "Raw & Untouched Play-of-Color Masterpieces",
       desc: "Sourced directly from the high-altitude volcanic plateaus of Welo. Exhibiting breathtaking spectral fire and crystal clarity, preserved in its natural rough form for international master lapidaries.",
-      image: bannerImg1,
+      image: gemBanner,
       badge: "Flagship Export"
     },
     {
@@ -36,7 +36,7 @@ const HomeBanner = ({ setCurrentPage, showToast }) => {
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % bannerSlides.length);
-    }, 6500);
+    }, 3000);
     return () => clearInterval(timer);
   }, [bannerSlides.length]);
   return (

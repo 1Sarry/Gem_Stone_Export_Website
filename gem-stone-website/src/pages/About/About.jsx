@@ -6,6 +6,7 @@ import emerald from "../../assets/images/EmeraldAbtCard.jpg";
 import unImg from "../../assets/images/UnkImgCard.jpg";
 import PageBanner from "../../components/layout/PageBanner";
 import AbtBannerImg from "../../assets/images/AbtBannerImg.png";
+import delanta from "../../assets/images/DelantaAbt.jpeg";
 const About = () => {
   const navigate = useNavigate();
   return (
@@ -42,20 +43,21 @@ const About = () => {
             <p className="text-gray-300 leading-relaxed">
               Established in 2025, Ethio Opal Trading PLC is an Addis
               Ababa-based gemstone trading enterprise connecting Ethiopian
-              gemstone sources with international markets. Our specialists bring
-              many years of field experience in gemstone sourcing, rough
-              valuation, and gemological inspection. We supply international
-              jewelers and lapidaries with ethically sourced, legally compliant
-              gemstones, offering authentic provenance, competitive pricing, and
-              careful parcel-level quality grading through transparent,
-              direct-origin trade.
+              gemstone sources with international markets. Our opals originate
+              directly from the world-renowned high-altitude plateaus of Wollo
+              (Welo), Ethiopia, primarily around the Wegel Tena and Delanta
+              region.
             </p>
-
+            <p>
+              
+            </p>
             <p className="text-gray-400 leading-relaxed">
-              From individual stones to graded gemstone parcels and
-              made-to-order sourcing, we work to meet our clients'
-              specifications while building reliable, long-term relationships
-              across the global gemstone trade.
+              Our specialists bring many years of field experience in gemstone
+              sourcing, rough valuation, and gemological inspection. We supply
+              international jewelers and lapidaries with ethically sourced,
+              legally compliant gemstones, offering authentic provenance,
+              competitive pricing, and careful parcel-level quality grading
+              through transparent, direct-origin trade.
             </p>
             <div className="grid grid-cols-2 gap-6 pt-4">
               <div className="bg-[#060a14] border border-[#1c2a47] p-4 rounded-xl">
@@ -78,7 +80,7 @@ const About = () => {
           </div>
           <div>
             <img
-              src={AboutImg}
+              src={delanta}
               alt="Mining terrain Ethiopia"
               className="rounded-2xl shadow-2xl border border-[#1c2a47] w-full h-[400px] object-cover"
               onError={(e) => {
@@ -96,9 +98,10 @@ const About = () => {
               Our Sourcing & Supply Capabilities
             </h2>
             <p className="text-gray-400 text-sm">
-              From direct-origin opal sourcing in Ethiopia to flexible gemstone
-              supply solutions, we connect international buyers with quality
-              gemstones tailored to their needs.
+              From individual stones to graded gemstone parcels and
+              made-to-order sourcing, we work to meet our clients'
+              specifications while building reliable, long-term relationships
+              across the global gemstone trade.
             </p>
           </div>
 

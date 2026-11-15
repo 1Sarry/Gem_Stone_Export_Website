@@ -1,13 +1,14 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Gem, Truck, FileText, Layers } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-
+import servBannerImg from "../../assets/images/ServBannerImg.png"
+import PageBanner from "../../components/layout/PageBanner";
 const ExportProcess = () => {
   const navigate = useNavigate();
   return (
     <div className="py-16 bg-[#0a0f1d]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        {/* <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <span className="text-[#E0A96D] text-xs uppercase tracking-widest font-semibold bg-[#141e33] px-3 py-1 rounded-md border border-[#E0A96D]/30">
             Export Services & Workflow
           </span>
@@ -18,9 +19,16 @@ const ExportProcess = () => {
             End-to-end handling from artisan mines in Ethiopia to your bonded
             warehouse worldwide.
           </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
+        </div> */}
+        <PageBanner
+          eyebrow="About Ethio Opal"
+          title="From Ethiopian Origins to Global Markets"
+          description="Connecting Ethiopia’s gemstone origins with the global market
+            through experienced sourcing, responsible trade, and a commitment to
+            quality and transparency."
+          imageUrl={servBannerImg}
+        />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20 mt-12">
           {[
             {
               title: "1. Direct Mine Sourcing & Acquisition",

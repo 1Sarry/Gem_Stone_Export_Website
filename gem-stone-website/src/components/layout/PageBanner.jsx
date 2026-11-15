@@ -29,7 +29,7 @@ const PageBanner = ({
           className="absolute inset-0 hidden md:block"
           style={{
             background:
-              'linear-gradient(90deg, #0A0F1D 0%, #0A0F1D 15%, rgba(10,15,29,0.85) 40%, rgba(10,15,29,0.1) 100%)',
+              'linear-gradient(90deg, #0A0F1D 0%, #0A0F1D 15%, rgba(10,15,29,0.65) 40%, rgba(10,15,29,0.1) 100%)',
           }}
         />
 
@@ -38,7 +38,7 @@ const PageBanner = ({
           className="absolute inset-0 md:hidden"
           style={{
             background:
-              'linear-gradient(180deg, rgba(10,15,29,0.65), #0A0F1D 100%)',
+              'linear-gradient(180deg, rgba(10,15,29,0.55), #0A0F1D 100%)',
           }}
         />
       </div>
