@@ -6,26 +6,12 @@ import emerald from "../../assets/images/EmeraldAbtCard.jpg";
 import unImg from "../../assets/images/UnkImgCard.jpg";
 import PageBanner from "../../components/layout/PageBanner";
 import AbtBannerImg from "../../assets/images/AbtBannerImg.png";
-import delanta from "../../assets/images/DelantaAbt.jpeg";
+import delanta from "../../assets/images/Delanta2.jpeg";
 const About = () => {
   const navigate = useNavigate();
   return (
     <div className="py-2 bg-[#0a0f1d]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        {/* <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <span className="text-[#E0A96D] text-xs uppercase tracking-widest font-semibold bg-[#141e33] px-3 py-1 rounded-md border border-[#E0A96D]/30">
-            About Ethio Opal
-          </span>
-          <h1 className="text-4xl sm:text-5xl font-serif font-bold text-white mt-4">
-            From Ethiopian Origins to Global Markets
-          </h1>
-          <p className="text-gray-300 text-base sm:text-lg">
-            Connecting Ethiopia’s gemstone origins with the global market
-            through experienced sourcing, responsible trade, and a commitment to
-            quality and transparency.
-          </p>
-        </div> */}
         <PageBanner
           eyebrow="About Ethio Opal"
           title="From Ethiopian Origins to Global Markets"
@@ -35,7 +21,7 @@ const About = () => {
           imageUrl={AbtBannerImg}
         />
         {/* Story Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20 mt-24">
           <div className="space-y-6">
             <h2 className="text-3xl font-serif font-bold text-white">
               Our Story, Expertise & Commitment
@@ -48,9 +34,7 @@ const About = () => {
               (Welo), Ethiopia, primarily around the Wegel Tena and Delanta
               region.
             </p>
-            <p>
-              
-            </p>
+            <p></p>
             <p className="text-gray-400 leading-relaxed">
               Our specialists bring many years of field experience in gemstone
               sourcing, rough valuation, and gemological inspection. We supply

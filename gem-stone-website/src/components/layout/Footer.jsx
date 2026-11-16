@@ -78,7 +78,7 @@ const Footer = () => {
             <ul className="space-y-3 text-sm">
               <li>
                 <Link to="/gemstones" className="text-gray-300 transition-colors hover:text-[#E0A96D]">
-                  Welo Play-of-Color Opal
+                  Wollo Play-of-Color Opal
                 </Link>
               </li>
               <li>
@@ -88,7 +88,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/gemstones" className="text-gray-300 transition-colors hover:text-[#E0A96D]">
-                  Shewa Dark Crystal Opal
+                  Dark Crystal Opal
                 </Link>
               </li>
               <li>
@@ -98,7 +98,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/gemstones" className="text-gray-300 transition-colors hover:text-[#E0A96D]">
-                  Kenticha Tourmaline &amp; Peridot
+                  Rich Green Color Emeralds
                 </Link>
               </li>
             </ul>
@@ -146,8 +146,8 @@ const Footer = () => {
         {/* Copyright and Policies */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-[#1c2a47] pt-8 text-center text-xs text-gray-500 md:flex-row md:text-left">
           <p>
-            &copy; {new Date().getFullYear()} Abyssinia Gems &amp; Minerals
-            Export PLC. All Rights Reserved.
+            &copy; {new Date().getFullYear()} Ethio Opals General
+            Trading PLC. All Rights Reserved.
           </p>
 
           <nav aria-label="Company policies" className="flex flex-wrap justify-center gap-x-6 gap-y-3">

@@ -38,7 +38,7 @@ const HomeBanner = ({ setCurrentPage, showToast }) => {
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % bannerSlides.length);
-    }, 4000);
+    }, 5000);
     return () => clearInterval(timer);
   }, [bannerSlides.length]);
   return (

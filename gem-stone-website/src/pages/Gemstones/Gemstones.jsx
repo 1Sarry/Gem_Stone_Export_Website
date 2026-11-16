@@ -32,7 +32,7 @@ const products = [
   
 {
     id: 5,
-    name: 'Natural Emerald',
+    name: 'Natural Sapphires',
     category: 'Sapphires',
     origin: 'Sapphire',
     description:
@@ -134,22 +134,7 @@ function Gemstones() {
           </div>
         )}
 
-        {/* Page Heading */}
-        {/* <div className="mx-auto mb-12 max-w-3xl space-y-4 text-center">
-          <span className="rounded-md border border-[#E0A96D]/30 bg-[#141e33] px-3 py-1 text-xs font-semibold uppercase tracking-widest text-[#E0A96D]">
-            Gemstone Collection
-          </span>
-
-          <h1 className="font-serif text-4xl font-bold text-white sm:text-5xl">
-            Explore Our Ethiopian Gemstones
-          </h1>
-
-          <p className="text-base text-gray-300 sm:text-lg">
-            Discover natural opals, emeralds, and sapphires.
-            Contact us for individual stones, graded parcels,
-            and sourcing options tailored to your requirements.
-          </p>
-        </div> */}
+      
 <PageBanner
   eyebrow="Our Gemstone Collection"
   title="Explore Our Ethiopian Gemstones"
