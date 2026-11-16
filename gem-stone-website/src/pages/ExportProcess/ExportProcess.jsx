@@ -1,21 +1,30 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Gem, Truck, FileText, Layers } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import servBannerImg from "../../assets/images/ServBannerImg.png"
+import servBannerImg from "../../assets/images/ServBannerImg.png";
 import PageBanner from "../../components/layout/PageBanner";
 const ExportProcess = () => {
   const navigate = useNavigate();
   return (
     <div className="py-2 bg-[#0a0f1d]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
         <PageBanner
           eyebrow="Export Services & Workflow"
-          title="Professional Mineral Export Solutions"
+          title="Professional Gemstones Export Solutions"
           description="End-to-end handling from artisan mines in Ethiopia to your bonded
             warehouse worldwide."
           imageUrl={servBannerImg}
         />
+        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4 mt-16">
+          <h1 className="text-4xl sm:text-5xl font-serif font-bold text-white mt-6">
+            Flexible Gemstone Supply for Every Buyer
+          </h1>
+          <p className="text-gray-300 text-base sm:text-lg">
+            Whether you are sourcing graded gemstone parcels, individual stones,
+            or made-to-order selections, we offer flexible supply options
+            tailored to your specifications.
+          </p>
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20 mt-12">
           {[
             {

@@ -157,7 +157,7 @@ const Footer = () => {
             <Link to="/export-process" className="transition-colors hover:text-gray-300">
               Customs &amp; Compliance
             </Link>
-            <Link to="/privacy-policy" className="transition-colors hover:text-gray-300">
+            <Link  className="transition-colors hover:text-gray-300">
               Privacy Policy
             </Link>
           </nav>

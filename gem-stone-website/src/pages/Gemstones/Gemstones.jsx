@@ -8,6 +8,7 @@ import PageBanner from '../../components/layout/PageBanner';
 import  gemstoneBannerImg from "../../assets/images/GemstonePageBanner.png";
 import emeraldCard from "../../assets/images/EmeraldGemCard.jpg";
 import  sappireCard from "../../assets/images/SappireGemCard.jpg";
+import { useNavigate } from 'react-router-dom';
 const products = [
   {
     id: 1,
@@ -74,6 +75,7 @@ const products = [
 ]
 
 function Gemstones() {
+  const navigate = useNavigate();
   const [selectedCategory, setSelectedCategory] = useState('All')
   const [modalProduct, setModalProduct] = useState(null)
   const [successMessage, setSuccessMessage] = useState('')
@@ -115,7 +117,7 @@ function Gemstones() {
   }
 
   return (
-    <section className="min-h-screen bg-[#0a0f1d] py-2">
+    <section className="min-h-screen bg-[#0a0f1d] py-2 pb-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         {/* Success Message */}
@@ -147,7 +149,7 @@ function Gemstones() {
             <button
               key={category}
               onClick={() => setSelectedCategory(category)}
-              className={`rounded-full px-6 py-2.5 text-sm font-medium transition-all ${
+              className={`cursor-pointer rounded-full px-6 py-2.5 text-sm font-medium transition-all ${
                 selectedCategory === category
                   ? 'bg-[#E0A96D] font-semibold text-black shadow-lg'
                   : 'border border-[#1c2a47] bg-[#060a14] text-gray-300 hover:border-[#E0A96D]/50'
@@ -203,8 +205,8 @@ function Gemstones() {
 
               <div className="p-6 pt-0">
                 <button
-                  onClick={() => setModalProduct(product)}
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#E0A96D] to-[#c78b4e] py-3 text-sm font-semibold text-black transition-transform hover:scale-[1.02]"
+                  onClick={() => navigate('/contact')}
+                  className=" cursor-pointer flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#E0A96D] to-[#c78b4e] py-3 text-sm font-semibold text-black transition-transform hover:scale-[1.02]"
                 >
                   <Mail className="h-4 w-4" />
                   <span>Inquire About This Gemstone</span>

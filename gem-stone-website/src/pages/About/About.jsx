@@ -10,7 +10,7 @@ import delanta from "../../assets/images/Delanta2.jpeg";
 const About = () => {
   const navigate = useNavigate();
   return (
-    <div className="py-2 bg-[#0a0f1d]">
+    <div className="py-2 bg-[#0a0f1d] pb-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <PageBanner
           eyebrow="About Ethio Opal"
