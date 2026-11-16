@@ -151,16 +151,17 @@ const About = () => {
             manufacturers to request custom bulk parcels or schedule a live
             video inspection.
           </p>
-          <div className=" flex justify-center gap-4">
+          <div className="flex flex-col sm:flex-row justify-center gap-4 w-full">
             <button
               onClick={() => navigate("/gemstones")}
-              className="bg-gradient-to-r from-[#E0A96D] to-[#c78b4e] text-black font-semibold px-8 py-3 rounded-full hover:scale-105 transition-all text-sm cursor-pointer"
+              className="w-full sm:w-auto bg-gradient-to-r from-[#E0A96D] to-[#c78b4e] text-black font-semibold px-8 py-3 rounded-full hover:scale-105 transition-all text-sm cursor-pointer"
             >
               Browse Gemstone Catalog
             </button>
+
             <button
               onClick={() => navigate("/contact")}
-              className="bg-[#141e33] border border-[#E0A96D]/50 text-white font-semibold px-8 py-3 rounded-full hover:bg-[#141e33] transition-all text-sm cursor-pointer"
+              className="w-full sm:w-auto bg-[#141e33] border border-[#E0A96D]/50 text-white font-semibold px-8 py-3 rounded-full hover:bg-[#141e33] transition-all text-sm cursor-pointer"
             >
               Contact Us Now
             </button>
