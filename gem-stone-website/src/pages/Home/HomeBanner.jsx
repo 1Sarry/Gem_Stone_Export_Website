@@ -7,30 +7,33 @@ import bannerImg3 from "../../assets/images/bannerimg3.jpg";
 import gemBanner from "../../assets/images/GemsColBanner2.jpeg";
 import bannerImg4 from "../../assets/images/HomeBannerImg5.jpeg";
 import bannerEmerald from "../../assets/images/BannerEmerald.jpeg";
+import imgCollection from "../../assets/images/GemCollections.jpg";
+import RealBanner from "../../assets/images/RealBanner.jpeg"
+import RealBanner3 from "../../assets/images/RealBanner3.jpeg"
 const HomeBanner = ({ setCurrentPage, showToast }) => {
   const navigate = useNavigate();
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const bannerSlides = [
     {
-      title: "Majestic Ethiopian Welo Opals",
+      title: "Majestic Ethiopian Wollo Opals",
       subtitle: "Raw & Untouched Play-of-Color Masterpieces",
       desc: "Sourced directly from the high-altitude plateaus of Wollo, particularly the Wegel Tena and Delanta regions. Discover Ethiopia's distinctive natural opals, valued for their captivating play-of-color and available in both rough and cut forms.",
-      image: bannerImg4,
+      image:  RealBanner,
       badge: "Direct-Origin Sourcing",
     },
     {
       title: "Vivid Natural Emeralds",
       subtitle: "Exceptional Clarity from Untapped Mineral Belts",
       desc: "Explore our natural emerald collection, featuring the rich green character of this treasured gemstone. Available in rough and cut forms, with flexible supply options for individual stones, graded parcels, and international buyer requirements.",
-      image: bannerEmerald,
+      image: imgCollection,
       badge: "Flexible Supply",
     },
     {
       title: "Exceptional Natural Sapphires",
       subtitle: "Raw Geological Wonders of East Africa",
       desc: "Discover natural sapphires selected for their distinctive color and gemstone character. Available in rough and cut forms, with individual stones, graded lots, and made-to-order sourcing tailored to the specifications of international buyers.",
-      image: gemBanner,
+      image: RealBanner3,
       badge: "Wholesale Inquiries",
     },
   ];

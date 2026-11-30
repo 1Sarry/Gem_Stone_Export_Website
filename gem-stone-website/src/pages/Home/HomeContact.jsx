@@ -12,7 +12,7 @@ const HomeContact = () => {
             Global Trade Partnership
           </span>
           <h2 className="text-3xl sm:text-5xl font-serif font-bold text-white mt-6">
-            Ready to Source Authentic Ethiopian Rough Stones?
+            Ready to Source Authentic Ethiopian Rough Gemstones?
           </h2>
           <p className="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto">
             Connect directly with our Addis Ababa export desk for custom

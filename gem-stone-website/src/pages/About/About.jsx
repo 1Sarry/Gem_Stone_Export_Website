@@ -7,6 +7,9 @@ import unImg from "../../assets/images/UnkImgCard.jpg";
 import PageBanner from "../../components/layout/PageBanner";
 import AbtBannerImg from "../../assets/images/AbtBannerImg.png";
 import delanta from "../../assets/images/Delanta2.jpeg";
+import gemCol from "../../assets/images/GemCollections.jpg"
+import ChocDark from "../../assets/images/ChocolateDark.jpg"
+import gemCol2 from "../../assets/images/GemColl2XNobg.png"
 const About = () => {
   const navigate = useNavigate();
   return (
@@ -18,7 +21,7 @@ const About = () => {
           description="Connecting Ethiopia’s gemstone origins with the global market
             through experienced sourcing, responsible trade, and a commitment to
             quality and transparency."
-          imageUrl={AbtBannerImg}
+          imageUrl={gemCol2}
         />
         {/* Story Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20 mt-24">
@@ -93,22 +96,23 @@ const About = () => {
             {[
               {
                 region: "Direct-Origin Sourcing",
-                mineral: "Wello Opals — Natural Play-of-Color",
-                desc: "Opals sourced directly from Ethiopia's Wollo region, particularly Wegel Tena and Delanta.",
-                image: opals,
-              },
-              {
-                region: "Flexible Supply Options",
-                mineral: "Individual Stones, Graded Parcels & Custom Sourcing",
-                desc: "From exceptional individual gemstones to graded lots and made-to-order sourcing, we tailor our supply to buyer specifications, including custom cutting and calibration.",
-                image: emerald,
+                mineral: "Rough & Pre-Formed Ethiopian Opals",
+                desc: "We supply both rough parcels and pre-formed gemstones across our Ethiopian Welo opal varieties, serving international jewelers, lapidaries, and collectors with diverse requirements.",
+                image: gemCol,
               },
               {
                 region: "Rough & Cut Gemstones",
-                mineral: "Opals, Sapphires & Emeralds",
-                desc: "We offer both rough and cut gemstones across our three confirmed gemstone families, serving international jewelers, lapidaries, and buyers with diverse requirements.",
-                image: unImg,
+                mineral: "Dark Base Precious Opal",
+                desc: "This rough chocolate opal nodule reveals brilliant flashes of crimson, emerald, and electric blue set against a deep brown base. Ideal for lapidary cutting or display as a raw natural specimen.",
+                image: ChocDark,
               },
+              {
+                region: "Flexible Supply Options",
+                mineral: "Crystal, White & Fire Opals",
+                desc: "Explore mixed wholesale parcels of natural Ethiopian Welo opals, featuring translucent crystal, white-base, and fiery amber nodules in matrix.",
+                image: gemCol2,
+              },
+              
             ].map((reg, idx) => (
               <div
                 key={idx}

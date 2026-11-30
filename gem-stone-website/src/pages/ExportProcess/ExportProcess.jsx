@@ -3,6 +3,7 @@ import { Gem, Truck, FileText, Layers } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import servBannerImg from "../../assets/images/ServBannerImg.png";
 import PageBanner from "../../components/layout/PageBanner";
+import  AmebrOpal from "../../assets/images/AmberBaseFireNoBg.png"
 const ExportProcess = () => {
   const navigate = useNavigate();
   return (
@@ -13,7 +14,8 @@ const ExportProcess = () => {
           title="Professional Gemstones Export Solutions"
           description="End-to-end handling from artisan mines in Ethiopia to your bonded
             warehouse worldwide."
-          imageUrl={servBannerImg}
+          imageUrl={AmebrOpal}
+          // imageUrl={servBannerImg}
         />
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4 mt-16">
           <h1 className="text-4xl sm:text-5xl font-serif font-bold text-white mt-6">

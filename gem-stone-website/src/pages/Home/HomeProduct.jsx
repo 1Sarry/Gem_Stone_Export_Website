@@ -1,60 +1,65 @@
-
-import { ArrowRight } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
-import React from 'react';
-import imgSP from "../../assets/images/HomeSerSP.jpeg"
-import imgEM from "../../assets/images/HomeSerEM.jpeg"
-import imgOP from "../../assets/images/HomeSerOP.jpeg"
+import { ArrowRight } from "lucide-react";
+import { useNavigate } from "react-router-dom";
+import React from "react";
+import imgSP from "../../assets/images/HomeSerSP.jpeg";
+import imgEM from "../../assets/images/HomeSerEM.jpeg";
+import imgOP from "../../assets/images/HomeSerOP.jpeg";
+import amberBaseOpal from "../../assets/images/AmberBaseFire.jpg";
+import honeyComb from "../../assets/images/Honecombx.jpg";
+import ChocolateOpals from "../../assets/images/ChocolateCrystalOpalx.jpg";
 const HomeProduct = () => {
   const navigate = useNavigate();
 
   const products = [
     {
-      name: "Ethiopian Wollo Opals",
-      origin: "Wollo (Welo), Ethiopia",
+      name: "Amber-Base Fire Opal Rough",
+      origin:
+        "Natural Ethiopian Dark Crystal Opal Rough – Glowing Red, Gold & Emerald Green Fire",
       supply: "Rough & Cut / Polished",
-      grade: "Natural Play-of-Color",
-      image: imgOP
+      grade: "Fire-Flash Opals",
+      image: amberBaseOpal,
     },
     {
-      name: "Natural Emeralds",
-      origin: "Origin Details Available Upon Inquiry",
+      name: "Rubbed Honeycomb Black Opal",
+      origin:
+        "Rare Ethiopian Honeycomb Black Opal Rub – Snakeskin Pattern with Orange & Green Fire",
       supply: "Rough & Cut / Polished",
-      grade: "Natural Green Gemstone",
-      image: imgEM
+      grade: "Rubbed & Pre-formed Opals",
+      image: honeyComb,
     },
     {
-      name: "Natural Sapphires",
-      origin: "Origin Details Available Upon Inquiry",
+      name: "Chocolate & Dark Opals",
+      origin:
+        "Raw Dark Crystal Wollo Opal Specimen – Fiery Red, Orange & Violet Flash",
       supply: "Rough & Cut / Polished",
-      grade: "Natural Corundum Gemstone",
-      image: imgSP
-    }
+      grade: "Semi-Rough Chocolate",
+      image: ChocolateOpals,
+    },
   ];
 
   return (
     <section className="py-20 bg-[#0a0f1d] border-t border-[#1c2a47]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
         {/* Section Heading */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16">
           <div className="space-y-4">
             <span className="text-[#E0A96D] text-xs uppercase tracking-widest font-semibold bg-[#141e33] px-3 py-1 rounded-md border border-[#E0A96D]/30">
-              Our Gemstone Collection
+              NATURAL WOLLO OPAL COLLECTION
             </span>
 
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white mt-6">
-              Discover Our Natural Gemstones
+              Rare Black, Honeycomb & Dark Crystal Opals
             </h2>
 
             <p className="text-gray-400">
-              Explore our opals, emeralds, and sapphires in rough and cut forms.
+              Explore a curated selection of natural, high-contrast Wollo opals
+              sourced directly from Ethiopia.
             </p>
           </div>
 
           <div className="mt-6 md:mt-0">
             <button
-              onClick={() => navigate('/gemstones')}
+              onClick={() => navigate("/gemstones")}
               className="bg-gradient-to-r from-[#E0A96D] to-[#c78b4e] text-black font-semibold px-6 py-3 rounded-full hover:scale-105 transition-all inline-flex items-center space-x-2 text-sm cursor-pointer"
             >
               <span>Explore Our Collection</span>
@@ -74,9 +79,10 @@ const HomeProduct = () => {
                 <img
                   src={prod.image}
                   alt={prod.name}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500"
                   onError={(e) => {
-                    e.target.src = "https://placehold.co/600x400/141e33/E0A96D?text=Gemstone";
+                    e.target.src =
+                      "https://placehold.co/600x400/141e33/E0A96D?text=Gemstone";
                   }}
                 />
 
@@ -92,7 +98,7 @@ const HomeProduct = () => {
 
                 <div className="text-xs text-gray-400 space-y-2">
                   <p>
-                    <strong className="text-gray-300">Origin:</strong>{" "}
+                    <strong className="text-gray-300">Description:</strong>{" "}
                     {prod.origin}
                   </p>
 
@@ -103,7 +109,7 @@ const HomeProduct = () => {
                 </div>
 
                 <button
-                  onClick={() => navigate('/gemstones')}
+                  onClick={() => navigate("/gemstones")}
                   className="w-full bg-[#141e33] border border-[#E0A96D]/40 text-[#E0A96D] py-2.5 rounded-xl text-sm font-semibold hover:bg-[#E0A96D] hover:text-black transition-all cursor-pointer"
                 >
                   Explore & Inquire
@@ -112,7 +118,6 @@ const HomeProduct = () => {
             </div>
           ))}
         </div>
-
       </div>
     </section>
   );

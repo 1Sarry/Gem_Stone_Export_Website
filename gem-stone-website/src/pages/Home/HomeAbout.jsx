@@ -3,6 +3,9 @@ import { ArrowRight, Compass } from "lucide-react";
 import saphireImg from "../../assets/images/SapphireAbt.jpg";
 import opalImg from "../../assets/images/Black_Opal_Rough_Gemstone.JPG";
 import { useNavigate } from "react-router-dom";
+import blackOpal from "../../assets/images/BlackOpal.jpg"
+import blackOpalSm from "../../assets/images/BlackOpalSmall.jpg"
+import opalBlueGreen from "../../assets/images/BlackRoughBlueGreenSmall.jpg"
 const HomeAbout = () => {
   const navigate = useNavigate();
   return (
@@ -43,7 +46,7 @@ const HomeAbout = () => {
           </div>
           <div className="grid grid-cols-2 gap-4">
             <img
-              src={saphireImg}
+              src={blackOpalSm}
               alt="Raw gemstones sorting"
               className="rounded-2xl shadow-2xl border border-[#1c2a47] w-full h-64 object-cover"
               onError={(e) => {
@@ -52,7 +55,7 @@ const HomeAbout = () => {
               }}
             />
             <img
-              src={opalImg}
+              src={opalBlueGreen}
               alt="Gemstone closeup"
               className="rounded-2xl shadow-2xl border border-[#1c2a47] w-full h-64 object-cover mt-8"
               onError={(e) => {

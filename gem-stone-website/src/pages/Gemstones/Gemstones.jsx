@@ -3,75 +3,112 @@ import { useState } from 'react'
 import { Mail, X } from 'lucide-react'
 import roughOpal from "../../assets/images/roughOpal.jpg";
 import crystalOpal from "../../assets/images/crystalOpal.jpg";
-import blackOpal from "../../assets/images/BlackOpal.jpeg";
 import PageBanner from '../../components/layout/PageBanner';
 import  gemstoneBannerImg from "../../assets/images/GemstonePageBanner.png";
 import emeraldCard from "../../assets/images/EmeraldGemCard.jpg";
 import  sappireCard from "../../assets/images/SappireGemCard.jpg";
 import { useNavigate } from 'react-router-dom';
+import chocDark from "../../assets/images/ChocolateDark.jpg";
+import honeyComb from "../../assets/images/HonecombX.jpg"
+import  AmebrOpal from "../../assets/images/AmberBaseFire.jpg"
+import blackOpal from "../../assets/images/BlackOpal.jpg"
+import peacockBlack from "../../assets/images/BlackRoughBlueGreenSmallX.jpg"
+import ChocolateDark from "../../assets/images/ChocolateCrystalOpalx.jpg"
+import darkBase from "../../assets/images/DarkBaseRedBlueX.jpg"
+import gemColl from "../../assets/images/GemColl2XNobg.png"
+import gemColl2 from "../../assets/images/GemCollections.jpg"
 const products = [
   {
     id: 1,
-    name: 'Opal in Its Natural State',
+    name: 'Snakeskin Honeycomb Dark Opal Rub',
     category: 'Opals',
-    origin: 'Rough Opal',
+    origin: 'HONEYCOMB PREFORM',
     description:
-      'Rough opal is opal before cutting and polishing. It may retain irregular shapes, natural surfaces, and portions of its surrounding host material.',
+      'A smooth, pre-shaped dark-base cabochon showcasing a rare cellular honeycomb pattern alive with bands of fiery orange and electric green.',
     image:
-      roughOpal,
+      honeyComb,
   },
   {
     id: 3,
-    name: 'Dark Body & Vivid Color Display',
+    name: 'Sunset-Flash Chocolate Opal Nodule',
     category: 'Opals',
-    origin: 'Black Opal',
+    origin: 'CHOCOLATE CRYSTAL ROUGH',
     description:
-      'Black opal is distinguished by its dark gray to black body tone. Its play-of-color can stand out strongly against the darker background, creating a striking contrast of spectral colors.',
+      'High-translucency dark brown opal partially framed in matrix, glowing with rolling waves of crimson red, fiery orange, and violet-blue.',
     image:
-      blackOpal,
+      ChocolateDark,
   },
   
 {
     id: 5,
-    name: 'Natural Sapphires',
-    category: 'Sapphires',
-    origin: 'Sapphire',
+    name: 'AMBER CRYSTAL SPECIMEN',
+    category: 'Opals',
+    origin: 'Glowing Fire-Flash Dark Crystal Opal',
     description:
-      'Sapphire is a durable variety of corundum, best known for its rich blue color but also found in other shades. Its brilliance and exceptional hardness make it highly valued in fine jewelry.',
+      'Semi-transparent dark amber opal packed with dense internal clusters of emerald green, golden-orange, and deep red play-of-color.',
     image:
-      sappireCard,
+      AmebrOpal,
+  },
+  {
+    id: 9,
+    name: 'Dark & Black Opal Cutting Lots',
+    category: 'Opals',
+    origin: 'WHOLESALE DARK PARCEL',
+    description:
+      'Hand-sorted wholesale parcels of rough black and dark-base Welo opals in matrix, selected for high-contrast spectral fire and lapidary yield.',
+    image:gemColl2
   },
   {
     id: 2,
-    name: 'Transparency & Play-of-Color',
+    name: 'BLACK OPAL SPECIMEN',
     category: 'Opals',
-    origin: 'Crystal Opal',
+    origin: 'Pinfire Black Opal in Rhyolite Matrix',
     description:
-      'Crystal opal is transparent to semi-transparent, allowing light to pass through its body. When precious, it displays flashes of spectral color as light interacts with its internal silica structure.',
+      'An unpolished jet-black opal core set in natural host rock, displaying sharp confetti and pinfire flashes of neon green, crimson, and amber.',
     image:
-      crystalOpal,
+      blackOpal,
   },
   {
     id: 4,
-    name: 'Rich Green Color & Natural Clarity',
-    category: 'Emeralds',
-    origin: 'Emerald',
+    name: 'PEACOCK BLACK OPAL',
+    category: 'Opals',
+    origin: 'Ocean Blue & Emerald Black Opal Rough',
     description:
-      'Emerald is a green variety of beryl, colored by trace amounts of chromium and sometimes vanadium. Its natural inclusions and rich green shades give each stone a distinctive character.',
+      'Pitch-black opal face set in textured pebble matrix, dominated by intense, rolling flashes of cobalt blue and emerald green',
     image:
-      emeraldCard,
+      peacockBlack,
   },
-  
-  // {
-  //   id: 3,
-  //   name: 'Natural Sapphire',
-  //   category: 'Sapphires',
-  //   origin: 'Ethiopia',
-  //   description:
-  //     'Natural sapphires available for buyer inquiries, with sourcing options based on requested specifications.',
-  //   image:
-  //     'https://images.unsplash.com/photo-1598560917505-59a3955c964a?auto=format&fit=crop&w=800&q=80',
-  // },
+{
+    id: 6,
+    name: 'Crimson & Royal Blue Flame Black Opal',
+    category: 'Opals',
+    origin: 'DARK BASE CUTTING ROUGH',
+    description:
+      'Raw dark-base Ethiopian opal bordered by sandstone crust, striking a bold contrast between electric blue highlights and vivid red-orange fire.',
+    image:darkBase
+      
+  },
+  {
+    id: 7,
+    name: 'Full-Spectrum Chocolate Matrix Nodule',
+    category: 'Opals',
+    origin: 'COLLECTOR SPECIMEN',
+    description:
+      'A substantial chocolate-base opal nodule framed in smooth clay matrix, radiating broad-flash crimson, emerald, gold, and violet fire.',
+    image:chocDark
+      
+  },
+ {
+    id: 8,
+    name: 'Uncut Rainbow-Flash Matrix Nodules',
+    category: 'Opals',
+    origin: 'CRYSTAL & WHITE PARCEL',
+    description:
+      'Mixed wholesale lots of translucent crystal, white-base, and honey opal nodules bursting with vivid pastel and neon rainbow play-of-color.',
+    image:gemColl
+      
+  },
+
 ]
 
 function Gemstones() {
@@ -141,7 +178,8 @@ function Gemstones() {
   eyebrow="Our Gemstone Collection"
   title="Explore Our Ethiopian Gemstones"
   description="Discover natural opals, emeralds, and sapphires in rough and cut forms. Explore our collections and inquire about individual stones, graded parcels, and custom sourcing."
-  imageUrl={gemstoneBannerImg}
+  // imageUrl={gemstoneBannerImg}
+   imageUrl={peacockBlack}
 />
         {/* Category Filters */}
         <div className="mb-12 flex flex-wrap justify-center gap-3 mt-6 ">
