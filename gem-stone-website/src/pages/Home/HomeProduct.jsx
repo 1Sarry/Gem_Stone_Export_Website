@@ -5,7 +5,7 @@ import imgSP from "../../assets/images/HomeSerSP.jpeg";
 import imgEM from "../../assets/images/HomeSerEM.jpeg";
 import imgOP from "../../assets/images/HomeSerOP.jpeg";
 import amberBaseOpal from "../../assets/images/AmberBaseFire.jpg";
-import honeyComb from "../../assets/images/Honecombx.jpg";
+import honeyComb from "../../assets/images/HonecombX.jpg";
 import ChocolateOpals from "../../assets/images/ChocolateCrystalOpalx.jpg";
 const HomeProduct = () => {
   const navigate = useNavigate();
